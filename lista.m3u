@@ -1,1 +1,4 @@
-Lista m3u
+#EXTM3U
+
+#EXTINF:-1,Teste Video (Big Buck Bunny)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
